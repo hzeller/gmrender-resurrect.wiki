@@ -17,4 +17,4 @@ fix the issue.
 | Controller; Version; OS       | gmrender version   | OK ?| Remarks
 | ----------------------------- | ------------------ | --- | ---------------------------------------------
 | BubbleUPnP; 1.6.10.1; Android | 2013-06-02_6870ac2 | YES | Controller supports Gapless.
-| Foobar2000  1.2.6 with foo_out_upnp 1.0 beta 4           | ?                  | YES   |  Need to set 24bit in output devices              
+| Foobar2000; 1.2.6 with foo_out_upnp 1.0 beta 4; Windows 7           | ?                  | YES   |  Need to set 24bit in output devices              
