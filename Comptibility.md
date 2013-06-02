@@ -1,0 +1,21 @@
+## Tested Controllers with gmrender-resurrect
+
+This is a table of UPnP/DNLA controllers tested with gmrender-resurrect. Please enter the version of your controller and the gmrender version (please do a fresh 'git pull' and compilation to make sure you
+test the latest version of gmrender resurrect).
+
+You can determine the gmrender version by invoking
+
+    $ src/gmediarender --version
+    gmediarender 0.0.7-git; 2013-06-01_8771137
+    ...
+
+The version number in this case is **2013-06-01_8771137** (this contains the exact git commit hash).
+
+If you find that there are problems with your renderer, please also file an issue, so that we can work to
+fix the issue.
+
+| Controller; Version; OS       | gmrender version   | OK ?| Remarks
+| ----------------------------- | ------------------ | --- | ---------------------------------------------
+| BubbleUPnP; 1.6.10.1; Android | 2013-06-01_8771137 | YES | Controller supports Gapless.
+| Foobar2000                    | ?                  | ?   |               
+
