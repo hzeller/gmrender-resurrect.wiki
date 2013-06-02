@@ -9,7 +9,7 @@ You can determine the gmrender version by invoking
     gmediarender 0.0.7-git; 2013-06-02_6870ac2
     ...
 
-The version number in this case is **2013-06-02_6870ac2** (this contains the exact git commit hash).
+The version number in this case is **2013-06-02_6870ac2** (this contains the abbreviated git commit hash which helps to track down exact version numbers in case of failures).
 
 If you find that there are problems with your renderer, please also file an issue, so that we can work to
 fix the issue.
