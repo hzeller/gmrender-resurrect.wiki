@@ -6,16 +6,15 @@ test the latest version of gmrender resurrect).
 You can determine the gmrender version by invoking
 
     $ src/gmediarender --version
-    gmediarender 0.0.7-git; 2013-06-01_8771137
+    gmediarender 0.0.7-git; 2013-06-02_6870ac2
     ...
 
-The version number in this case is **2013-06-01_8771137** (this contains the exact git commit hash).
+The version number in this case is **2013-06-02_6870ac2** (this contains the exact git commit hash).
 
 If you find that there are problems with your renderer, please also file an issue, so that we can work to
 fix the issue.
 
 | Controller; Version; OS       | gmrender version   | OK ?| Remarks
 | ----------------------------- | ------------------ | --- | ---------------------------------------------
-| BubbleUPnP; 1.6.10.1; Android | 2013-06-01_8771137 | YES | Controller supports Gapless.
+| BubbleUPnP; 1.6.10.1; Android | 2013-06-02_6870ac2 | YES | Controller supports Gapless.
 | Foobar2000                    | ?                  | ?   |               
-
