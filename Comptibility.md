@@ -18,3 +18,4 @@ fix the issue.
 | ----------------------------- | ------------------ | --- | ---------------------------------------------
 | BubbleUPnP; 1.6.10.1; Android | 2013-06-02_6870ac2 | YES | Controller supports Gapless.
 | Foobar2000; 1.2.6 with foo_out_upnp 1.0 beta 4; Windows 7           | ?                  | YES   |  Need to set 24bit in output devices              
+| Leia; 0.6 alpha 2; Linux 64bit| 2013-10-29_e2eb785 | YES | Project seems abandoned
