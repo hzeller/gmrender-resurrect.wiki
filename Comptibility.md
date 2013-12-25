@@ -20,3 +20,4 @@ fix the issue.
 | Foobar2000; 1.2.6 with foo_out_upnp 1.0 beta 4; Windows 7           | ?                  | YES   |  Need to set 24bit in output devices              
 | Leia; 0.6 alpha 2; Linux 64bit| 2013-10-29_e2eb785 | YES | Project seems abandoned
 | Kinsky; 4.3.14; Android| 2013-10-29_e2eb785 | YES | Plays only first track in list
+| AllCast; 1.0.3.2; Android| 2013-10-29_e2eb785 | YES? | Plays only media (pictures not supported)
