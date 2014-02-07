@@ -21,3 +21,4 @@ fix the issue.
 | Leia; 0.6 alpha 2; Linux 64bit| 2013-10-29_e2eb785 | YES | Project seems abandoned
 | Kinsky; 4.3.14; Android| 2013-10-29_e2eb785 | YES | Plays only first track in list
 | AllCast; 1.0.3.2; Android| 2013-10-29_e2eb785 | YES? | Plays only media (pictures not supported)
+| 2player; 2.0.77; Android | 2013-09-18_6d66c7b | YES | Controlling audio playback works
