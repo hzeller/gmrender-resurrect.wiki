@@ -22,3 +22,4 @@ fix the issue.
 | Kinsky; 4.3.14; Android| 2013-10-29_e2eb785 | YES | Plays only first track in list
 | AllCast; 1.0.3.2; Android| 2013-10-29_e2eb785 | YES? | Plays only media (pictures not supported)
 | 2player; 2.0.77; Android | 2013-09-18_6d66c7b | YES | Controlling audio playback works
+| HTC one native DLNA support; ; Android | 2014-02-05_4534644 | NO| Not visible
