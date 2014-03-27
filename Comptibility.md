@@ -1,6 +1,6 @@
 ## Tested Controllers with gmrender-resurrect
 
-This is a table of UPnP/DNLA controllers tested with gmrender-resurrect. Please enter the version of your controller and the gmrender version (please do a fresh 'git pull' and compilation to make sure you
+This is a table of UPnP/DLNA controllers tested with gmrender-resurrect. Please enter the version of your controller and the gmrender version (please do a fresh 'git pull' and compilation to make sure you
 test the latest version of gmrender resurrect).
 
 You can determine the gmrender version by invoking
