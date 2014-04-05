@@ -24,4 +24,4 @@ fix the issue.
 | 2player; 2.0.77; Android | 2013-09-18_6d66c7b | YES | Controlling audio playback works
 | HTC one native DLNA support; ; Android | 2014-02-05_4534644 | NO| Not visible
 | BubbleUPnP; 1.8.4; Android | 2014-02-05_4534644 | YES| Impressed, it's perfect!!!
-| UPnPlay; 0.0.84; Android | 2014-03-01_61f5a8f | YES | Works well
+| UPnPlay; 0.0.84; Android | 2014-03-01_61f5a8f | YES | Audio works well
