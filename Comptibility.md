@@ -25,3 +25,4 @@ fix the issue.
 | HTC one native DLNA support; ; Android | 2014-02-05_4534644 | NO| Not visible
 | BubbleUPnP; 1.8.4; Android | 2014-02-05_4534644 | YES| Impressed, it's perfect!!!
 | UPnPlay; 0.0.84; Android | 2014-03-01_61f5a8f | YES | Audio works well
+| ControlDLNA; 0.5.3; Android | 2014-02-05_4534644 | YES | Open Source Control Point
