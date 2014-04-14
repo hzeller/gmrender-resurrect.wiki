@@ -26,3 +26,5 @@ fix the issue.
 | BubbleUPnP; 1.8.4; Android | 2014-02-05_4534644 | YES| Impressed, it's perfect!!!
 | UPnPlay; 0.0.84; Android | 2014-03-01_61f5a8f | YES | Audio works well
 | ControlDLNA; 0.5.3; Android | 2014-02-05_4534644 | YES | Open Source Control Point
+| UPnP Monkey;1.2; Android | 2014-03-01_61f5a8f | YES | Works perfect with audio! Free + no restrictions as in BubbleDLNA! Nice GUI. 
+| Samsung Stock Music  Player App;6.0.1; Android | 2014-03-01_61f5a8f | YES | Streams Music from Smartphone to gmediarenderer.
