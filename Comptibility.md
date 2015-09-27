@@ -16,3 +16,15 @@
 </ul>
 </p>
 
+<p><b>Mac OSX</b>
+<ul>
+<li>Linn Kinsky - works quite well as DLNA Controller. Browse music provided by a DLNA music serber (like minidlna), or your local Files. ITunes plug in didn't work with me. Understands OpenHome.</li>
+<li>Linn Kazoo. Works also pretty fine. But has less functionality than Kinsky.</li>
+</ul>
+</p>
+<p><b>iOS</b>
+<ul>
+<li>Kinsky works ver well. Like Kinsky for Mac OSX (Seeh above.)</li>
+<li>MediaController works as DLNA server, renderer and Controller. Serve your lokal music files via the DLNA protocoll, controll a renderer or render music on your iPhone. Works good with the gmediarender-resurrect. Does not understand OpenHome.</li>
+</ul>
+</p>
