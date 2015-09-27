@@ -28,3 +28,5 @@ fix the issue.
 | ControlDLNA; 0.5.3; Android | 2014-02-05_4534644 | YES | Open Source Control Point
 | UPnP Monkey;1.2; Android | 2014-03-01_61f5a8f | YES | Works perfect with audio! Free + no restrictions as in BubbleDLNA! Nice GUI. 
 | Samsung Stock Music  Player App;6.0.1; Android | 2014-03-01_61f5a8f | YES | Streams Music from Smartphone to gmediarenderer.
+| Kinsky;4.3.21;iOS | 	2015-05-06_aa3d02c | YES | DLNA Controller. Understands OpenHome. You need a music server like minidlna. Cant play locally stored music
+|MediaConnect;3.1.2;iOS | 2015-05-06_aa3d02c | YES | DLNA Controller, Server and Renderer. Use your iPhone as Renderer, Server and/or Controller. Does not understand OpenHome. 
