@@ -24,7 +24,12 @@
 </p>
 <p><b>iOS</b>
 <ul>
-<li>Kinsky works ver well. Like Kinsky for Mac OSX (Seeh above.)</li>
-<li>MediaController works as DLNA server, renderer and Controller. Serve your lokal music files via the DLNA protocoll, controll a renderer or render music on your iPhone. Works good with the gmediarender-resurrect. Does not understand OpenHome.</li>
+<li>Kinsky works very well. Like Kinsky for Mac OSX (See above.)</li>
+<li>MediaController works as DLNA server, renderer and Controller. Serve your lokal music files via the DLNA protocoll, control a renderer or render music on your iPhone. Works good with the gmediarender-resurrect. Does not understand OpenHome.</li>
+</ul>
+</p>
+<p><b>BlackBerry OS</b>
+<ul>
+<li>Native music player. Playback works; no volume control on the client side.</li>
 </ul>
 </p>
