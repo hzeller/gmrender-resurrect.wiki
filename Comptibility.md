@@ -6,6 +6,10 @@
 <li>[MediaHouse (free)](https://play.google.com/store/apps/details?id=com.dbapp.android.mediahouse&hl=de): works fine, also detects [uShare](http://ushare.geexbox.org/) on Linux as media server</li>
 <li>BubbleUPnP https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp Works well with minidlna as the server http://sourceforge.net/projects/minidlna/</li>
 <li>I tried all above except the first one, UPnP Monkey is the best one.It supports multiple renders simultaneously https://play.google.com/store/apps/details?id=at.bcoder.upnpmonkey&hl=en</li>
+<li>DroidUPnP works find, its open source and can be installed from F-Droid. 
+    [DroidUPnP SourceCode](https://github.com/trishika/DroidUPnP/)
+    [DroidUPnP PlayStore](https://play.google.com/store/apps/details?id=org.droidupnp&hl=de)
+    [DroidUPnP F-Droid](https://f-droid.org/repository/browse/?fdfilter=droidupnp&fdid=org.droidupnp)</li>
 </ul>
 </p>
 
