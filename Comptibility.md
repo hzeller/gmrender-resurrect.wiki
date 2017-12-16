@@ -4,7 +4,7 @@
 <li>iMediaShare, Works great as a controller, successfully streams local videos from the phone</li>
 <li>AllConnect, Successfully streams Youtube, local videos</li>
 <li>AllStream, Streams perfectly, controls the volume.</li>
-<li>[MediaHouse \(free\)](https://play.google.com/store/apps/details?id=com.dbapp.android.mediahouse&hl=de): works fine, also detects [uShare](http://ushare.geexbox.org/) on Linux as media server</li>
+<li>[MediaHouse (free)](https://play.google.com/store/apps/details?id=com.dbapp.android.mediahouse&hl=de): works fine, also detects [uShare](http://ushare.geexbox.org/) on Linux as media server</li>
 <li>BubbleUPnP https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp Works well with minidlna as the server http://sourceforge.net/projects/minidlna/</li>
 <li>I tried all above except the first one, UPnP Monkey is the best one.It supports multiple renders simultaneously https://play.google.com/store/apps/details?id=at.bcoder.upnpmonkey&hl=en</li>
 <li>DroidUPnP works fine, it's open source and can be installed from F-Droid. 
