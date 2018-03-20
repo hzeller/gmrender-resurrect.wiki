@@ -4,7 +4,7 @@
 - iMediaShare, Works great as a controller, successfully streams local videos from the phone
 - Streambels, another Android app works fine as a controller
 - [MediaHouse (free)](https://play.google.com/store/apps/details?id=com.dbapp.android.mediahouse&hl=de): works fine, also detects [uShare](http://ushare.geexbox.org/) on Linux as media server
-- [BubbleUPnP](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp) works well with [minidlna](http://sourceforge.net/projects/minidlna/) as the server 
+- [BubbleUPnP](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp) works well with [minidlna](http://sourceforge.net/projects/minidlna/) as well as BubbleUPnP](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp) itself as the server 
 - BubbleUPnP with [Gerbera](https://github.com/v00d00/gerbera/) (MediaTomb fork) works fine.
 - I tried all above except the first one, UPnP Monkey is the best one.It supports multiple renders simultaneously https://play.google.com/store/apps/details?id=at.bcoder.upnpmonkey&hl=en
 - DroidUPnP works fine, it's open source and can be installed from F-Droid. 
