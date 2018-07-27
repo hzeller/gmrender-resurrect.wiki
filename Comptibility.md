@@ -11,6 +11,7 @@
     [DroidUPnP SourceCode](https://github.com/trishika/DroidUPnP/),
     [DroidUPnP PlayStore](https://play.google.com/store/apps/details?id=org.droidupnp&hl=de), 
     [DroidUPnP F-Droid](https://f-droid.org/repository/browse/?fdfilter=droidupnp&fdid=org.droidupnp)
+- Neutron Music Player.
 
 # Windows
 - Windows Media 'Play To' feature works fine as well.  It allows you to play multiple audio tracks to multiple devices, but not in sync.
