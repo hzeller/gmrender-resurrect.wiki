@@ -12,6 +12,7 @@
     [DroidUPnP PlayStore](https://play.google.com/store/apps/details?id=org.droidupnp&hl=de), 
     [DroidUPnP F-Droid](https://f-droid.org/repository/browse/?fdfilter=droidupnp&fdid=org.droidupnp)
 - Neutron Music Player.
+- [Hi-Fi Cast](https://play.google.com/store/apps/details?id=com.findhdmusic.app.upnpcast) with [MinimServer](https://minimserver.com/) works well.
 
 # Windows
 - Windows Media 'Play To' feature works fine as well.  It allows you to play multiple audio tracks to multiple devices, but not in sync.
