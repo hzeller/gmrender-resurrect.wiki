@@ -32,4 +32,4 @@
 - Native music player. Playback works; no volume control on the client side.
 
 # Linux OS
-- Ubuntu 18.04 LTS, works well using Logitech Media Server (v7.9.2) with the UPnP/DLNA Bridge plugin (v1.25.1.)
+- Music server (Ubuntu 18.04 LTS OS) running Logitech Media Server (v7.9.2) with the UPnP/DLNA Bridge plugin (v1.25.1) installed. Client device (Ubuntu 16.04 LTS) using gmediarender, configured to use ALSA to send music to a USB DAC / headphone amp.
