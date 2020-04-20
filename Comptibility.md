@@ -10,7 +10,7 @@
 - DroidUPnP works fine, it's open source and can be installed from F-Droid. 
     [DroidUPnP SourceCode](https://github.com/trishika/DroidUPnP/),
     [DroidUPnP PlayStore](https://play.google.com/store/apps/details?id=org.droidupnp&hl=de), 
-    [DroidUPnP F-Droid](https://f-droid.org/repository/browse/?fdfilter=droidupnp&fdid=org.droidupnp)
+    [DroidUPnP F-Droid](https://f-droid.org/en/packages/org.droidupnp/)
 - Neutron Music Player.
 - [Hi-Fi Cast](https://play.google.com/store/apps/details?id=com.findhdmusic.app.upnpcast) with [MinimServer](https://minimserver.com/) works well.
 
