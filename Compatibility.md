@@ -31,3 +31,4 @@ fix the issue.
 | Kinsky;4.3.21;iOS | 	2015-05-06_aa3d02c | YES | DLNA Controller. Understands OpenHome. You need a music server like minidlna. Cant play locally stored music
 |MediaConnect;3.1.2;iOS | 2015-05-06_aa3d02c | YES | DLNA Controller, Server and Renderer. Use your iPhone as Renderer, Server and/or Controller. Does not understand OpenHome. 
 |Audio Station;6.5.3;Synology DSM | 2020-01-09_26d8f7e | YES | As DLNA Renderer, using Audio Station as server, DS Audio from Android as controller. Headless on Raspbian (libupnp-1.8.4; glib-2.58.3; gstreamer-1.14.4). Like a charm
+| eezUPnP; 3.1.0.201710202124; linux.manjaro | 0.0.8_git2020-01-09_26d8f7e | YES| Using it headless on rpi 3, with minimserver running on the same rpi. starting with init.d
