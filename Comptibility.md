@@ -20,10 +20,12 @@
 - Windows 8/8.1 will show devices and can play both audio and video.  Some apps like Xbox Music won't show the device even though it's installed when they play certain DRM protected content.
 - Windows 8.1 RT with Marvell AVASTAR Wireless-N Network controller drivers V14.62.17215.91 won't properly receive UDP packets and therefore uPNP packets, so won't find the devices.
 - Foobar2000 with [UPnP/DLNA Renderer, Server, Control Point](https://www.foobar2000.org/components/view/foo_upnp) component.
+- [MusPnp](https://github.com/phpbg/muspnp/)
 
 # Mac OSX
 - Linn Kinsky - works quite well as DLNA Controller. Browse music provided by a DLNA music server (like minidlna), or your local Files. ITunes plug in didn't work with me. Understands OpenHome.
 - Linn Kazoo. Works also pretty fine. But has less functionality than Kinsky.
+- [MusPnp](https://github.com/phpbg/muspnp/)
 
 # iOS
 - Kinsky works very well. Like Kinsky for Mac OSX (See above.)
@@ -38,3 +40,4 @@
 - MoodeAudio 7.6 (Debian Buster) with active miniDLNA works good with the gmediarender-resurrect. (https://github.com/quatmo/gmrender-volumio/)
 # Home Assistant Operating System
 - Home Assistant version core-2021.2.3. Used as a media player entity. Volume, play and pause all work. It also works tts.
+- [MusPnp](https://github.com/phpbg/muspnp/)
