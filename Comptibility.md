@@ -38,6 +38,7 @@
 - Music server (Ubuntu 18.04 LTS OS) running Logitech Media Server (v7.9.2) with the UPnP/DLNA Bridge plugin (v1.25.1) installed. Client device (Ubuntu 16.04 LTS) using gmediarender, configured to use ALSA to send music to a USB DAC / headphone amp.
 - Volumio 3 (Debian Buster) with Plugin miniDLNA works good with the gmediarender-resurrect. (https://github.com/quatmo/gmrender-volumio/)
 - MoodeAudio 7.6 (Debian Buster) with active miniDLNA works good with the gmediarender-resurrect. (https://github.com/quatmo/gmrender-volumio/)
+- [MusPnp](https://github.com/phpbg/muspnp/)
+
 # Home Assistant Operating System
 - Home Assistant version core-2021.2.3. Used as a media player entity. Volume, play and pause all work. It also works tts.
-- [MusPnp](https://github.com/phpbg/muspnp/)
