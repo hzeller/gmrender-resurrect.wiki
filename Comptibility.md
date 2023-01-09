@@ -14,7 +14,7 @@
     [DroidUPnP F-Droid](https://f-droid.org/en/packages/org.droidupnp/)
 - Neutron Music Player.
 - [Hi-Fi Cast](https://play.google.com/store/apps/details?id=com.findhdmusic.app.upnpcast) with [MinimServer](https://minimserver.com/) works well.
-- Go2TV successfully streams local media from the phone
+- [Go2TV](https://github.com/alexballas/go2tv) successfully streams local media from the phone
 
 # Windows
 - Windows Media 'Play To' feature works fine as well.  It allows you to play multiple audio tracks to multiple devices, but not in sync.
