@@ -14,6 +14,7 @@
     [DroidUPnP F-Droid](https://f-droid.org/en/packages/org.droidupnp/)
 - Neutron Music Player.
 - [Hi-Fi Cast](https://play.google.com/store/apps/details?id=com.findhdmusic.app.upnpcast) with [MinimServer](https://minimserver.com/) works well.
+- Go2TV successfully streams local media from the phone
 
 # Windows
 - Windows Media 'Play To' feature works fine as well.  It allows you to play multiple audio tracks to multiple devices, but not in sync.
@@ -21,11 +22,13 @@
 - Windows 8.1 RT with Marvell AVASTAR Wireless-N Network controller drivers V14.62.17215.91 won't properly receive UDP packets and therefore uPNP packets, so won't find the devices.
 - Foobar2000 with [UPnP/DLNA Renderer, Server, Control Point](https://www.foobar2000.org/components/view/foo_upnp) component.
 - [MusPnp](https://github.com/phpbg/muspnp/)
+- [Go2TV](https://github.com/alexballas/go2tv)
 
 # Mac OSX
 - Linn Kinsky - works quite well as DLNA Controller. Browse music provided by a DLNA music server (like minidlna), or your local Files. ITunes plug in didn't work with me. Understands OpenHome.
 - Linn Kazoo. Works also pretty fine. But has less functionality than Kinsky.
 - [MusPnp](https://github.com/phpbg/muspnp/)
+- [Go2TV](https://github.com/alexballas/go2tv)
 
 # iOS
 - Kinsky works very well. Like Kinsky for Mac OSX (See above.)
@@ -39,6 +42,7 @@
 - Volumio 3 (Debian Buster) with Plugin miniDLNA works good with the gmediarender-resurrect. (https://github.com/quatmo/gmrender-volumio/)
 - MoodeAudio 7.6 (Debian Buster) with active miniDLNA works good with the gmediarender-resurrect. (https://github.com/quatmo/gmrender-volumio/)
 - [MusPnp](https://github.com/phpbg/muspnp/)
+- [Go2TV](https://github.com/alexballas/go2tv)
 
 # Home Assistant Operating System
 - Home Assistant version core-2021.2.3. Used as a media player entity. Volume, play and pause all work. It also works tts.
