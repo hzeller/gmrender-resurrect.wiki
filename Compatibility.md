@@ -39,7 +39,7 @@
 | Linn Kinsky | | Works quite well as DLNA Controller. Browse music provided by a DLNA music server (like minidlna), or your local Files. iTunes plug in didn't work with me. |
 | MusPnp | [Github](https://github.com/phpbg/muspnp/) | |
 
-# Linux OS
+# Linux
 | Name | Links | Notes |
 |------|-------|-------|
 | eezUPnP | [Website](http://www.eezupnp.de/) | Version 3.1.0.201710202124 works on a Raspberry Pi 3. |
@@ -47,7 +47,6 @@
 | MusPnp | [Github](https://github.com/phpbg/muspnp/) | |
 | Volumio 3 | [Website](https://volumio.com/en/) | Works well with miniDLNA plugin on Debian Buster.<br> See also: https://github.com/quatmo/gmrender-volumio/ |
 | MoodeAudio | [Website](https://moodeaudio.org/) | Tested with v7.6 on Debian Buster. |
-
 
 # Misc
 | Platform | Name | Links | Notes |
