@@ -1,34 +1,56 @@
-## Tested Controllers with gmrender-resurrect
+# Android
+| Name | Links | Notes |
+|------|-------|-------|
+| AllConnect           | | Successfully streams YouTube & local videos. |
+| AllStream            | | Streams perfectly, controls the volume. |
+| BubbleUPnP           | [Play Store](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp) | <br>Works well with [ReadyMedia (miniDLNA)](https://sourceforge.net/projects/minidlna/), [Gerbera](https://github.com/gerbera/gerbera), and [Serviio](https://serviio.org/). <br>Also works as a media server. |
+| DroidUPnP            | [F-Droid](https://f-droid.org/en/packages/org.droidupnp/)<br>[Github](https://github.com/trishika/DroidUPnP/)<br>[~~Play Store~~](https://play.google.com/store/apps/details?id=org.droidupnp&hl=de) | Works fine. Open source and can be installed from F-Droid. |
+| DS Audio             | [Play Store](https://play.google.com/store/apps/details?id=com.synology.DSaudio) | Using Audio Station as server. |
+| Go2TV                | [Github](https://github.com/alexballas/go2tv) | Streams local media from the phone. |
+| Hi-Fi Cast           | [Play Store](https://play.google.com/store/apps/details?id=com.findhdmusic.app.upnpcast) | Works well with [MinimServer](https://minimserver.com/) and [Gerbera](https://github.com/gerbera/gerbera). |
+| iMediaShare          | [Play Store](https://play.google.com/store/apps/details?id=com.bianor.amspersonal) | Works great as a controller. Streams local videos from the phone. |
+| MediaHouse (free)    | [~~Play Store~~](https://play.google.com/store/apps/details?id=com.dbapp.android.mediahouse) | Works fine.<br> Detects [uShare](https://ushare.geexbox.org/) on Linux as media server. |
+| Neutron Music Player | | |
+| Streambels           | | Works fine as a controller. |
+| UPnP Monkey          | [~~Play Store~~](https://play.google.com/store/apps/details?id=at.bcoder.upnpmonkey) | Supports multiple renders simultaneously. |
 
-This is a table of UPnP/DLNA controllers tested with gmrender-resurrect. Please enter the version of your controller and the gmrender version (please do a fresh 'git pull' and compilation to make sure you
-test the latest version of gmrender resurrect).
+# iOS
+| Name | Links | Notes |
+|------|-------|-------|
+| Kinsky | | Works very well. Like Kinsky for Mac. |
+| MediaController | | Works as DLNA server, renderer and controller. Serves local music files. |
 
-You can determine the gmrender version by invoking
+# Windows
+| Name | Links | Notes |
+|------|-------|-------|
+| Foobar2000 | [Website](https://www.foobar2000.org) | Use [UPnP/DLNA Renderer, Server, Control Point](https://www.foobar2000.org/components/view/foo_upnp) component. |
+| Go2TV | [Github](https://github.com/alexballas/go2tv) | |
+| MusPnp | [Github](https://github.com/phpbg/muspnp/) | |
+| Windows Media 'Play To' | N/A | Allows you to play multiple audio tracks to multiple devices, but not in sync. |
+| Windows 8/8.1 | N/A | Shows devices and can play both audio and video. Some apps like Xbox Music won't show the device even though it's installed when they play certain DRM protected content. | |
 
-    $ src/gmediarender --version
-    gmediarender 0.0.7-git; 2013-06-02_6870ac2
-    ...
+**Note**: Windows 8.1 RT with Marvell AVASTAR Wireless-N Network controller drivers V14.62.17215.91 won't properly receive UDP packets and therefore UPnP packets, so won't find the devices.
 
-The version number in this case is **2013-06-02_6870ac2** (this contains the abbreviated git commit hash which helps to track down exact version numbers in case of failures).
+# Mac
+| Name | Links | Notes |
+|------|-------|-------|
+| Go2TV | [Github](https://github.com/alexballas/go2tv) | |
+| Linn Kazoo | [App Store](https://apps.apple.com/gb/app/linn-kazoo/id848937349) | Works also pretty fine. But has less functionality than Kinsky. |
+| Linn Kinsky | | Works quite well as DLNA Controller. Browse music provided by a DLNA music server (like minidlna), or your local Files. iTunes plug in didn't work with me. |
+| MusPnp | [Github](https://github.com/phpbg/muspnp/) | |
 
-If you find that there are problems with your renderer, please also file an issue, so that we can work to
-fix the issue.
+# Linux OS
+| Name | Links | Notes |
+|------|-------|-------|
+| eezUPnP | [Website](http://www.eezupnp.de/) | Version 3.1.0.201710202124 works on a Raspberry Pi 3. |
+| Go2TV | [Github](https://github.com/alexballas/go2tv) | |
+| MusPnp | [Github](https://github.com/phpbg/muspnp/) | |
+| Volumio 3 | [Website](https://volumio.com/en/) | Works well with miniDLNA plugin on Debian Buster.<br> See also: https://github.com/quatmo/gmrender-volumio/ |
+| MoodeAudio | [Website](https://moodeaudio.org/) | Tested with v7.6 on Debian Buster. |
 
-| Controller; Version; OS       | gmrender version   | OK ?| Remarks
-| ----------------------------- | ------------------ | --- | ---------------------------------------------
-| BubbleUPnP; 1.6.10.1; Android | 2013-06-02_6870ac2 | YES | Controller supports Gapless.
-| Foobar2000; 1.2.6 with foo_out_upnp 1.0 beta 4; Windows 7           | ?                  | YES   |  Need to set 24bit in output devices              
-| Leia; 0.6 alpha 2; Linux 64bit| 2013-10-29_e2eb785 | YES | Project seems abandoned
-| Kinsky; 4.3.14; Android| 2013-10-29_e2eb785 | YES | Plays only first track in list
-| AllCast; 1.0.3.2; Android| 2013-10-29_e2eb785 | YES? | Plays only media (pictures not supported)
-| 2player; 2.0.77; Android | 2013-09-18_6d66c7b | YES | Controlling audio playback works
-| HTC one native DLNA support; ; Android | 2014-02-05_4534644 | NO| Not visible
-| BubbleUPnP; 1.8.4; Android | 2014-02-05_4534644 | YES| Impressed, it's perfect!!!
-| UPnPlay; 0.0.84; Android | 2014-03-01_61f5a8f | YES | Audio works well
-| ControlDLNA; 0.5.3; Android | 2014-02-05_4534644 | YES | Open Source Control Point
-| UPnP Monkey;1.2; Android | 2014-03-01_61f5a8f | YES | Works perfect with audio! Free + no restrictions as in BubbleDLNA! Nice GUI. 
-| Samsung Stock Music  Player App;6.0.1; Android | 2014-03-01_61f5a8f | YES | Streams Music from Smartphone to gmediarenderer.
-| Kinsky;4.3.21;iOS | 	2015-05-06_aa3d02c | YES | DLNA Controller. Understands OpenHome. You need a music server like minidlna. Cant play locally stored music
-|MediaConnect;3.1.2;iOS | 2015-05-06_aa3d02c | YES | DLNA Controller, Server and Renderer. Use your iPhone as Renderer, Server and/or Controller. Does not understand OpenHome. 
-|Audio Station;6.5.3;Synology DSM | 2020-01-09_26d8f7e | YES | As DLNA Renderer, using Audio Station as server, DS Audio from Android as controller. Headless on Raspbian (libupnp-1.8.4; glib-2.58.3; gstreamer-1.14.4). Like a charm
-| eezUPnP; 3.1.0.201710202124; linux.manjaro | 0.0.8_git2020-01-09_26d8f7e | YES| Using it headless on rpi 3, with minimserver running on the same rpi. starting with init.d
+
+# Misc
+| Platform | Name | Links | Notes |
+|----------|------|-------|-------|
+| Home Assistant OS | Media Player Entity | [Website](https://www.home-assistant.io/integrations/media_player/) | Tested with 2021.2.3 & 2023.1.7. Volume, play, pause and TTY all function. |
+| BlackBerry OS | Native Music Player | | Playback works. No volume control. |
