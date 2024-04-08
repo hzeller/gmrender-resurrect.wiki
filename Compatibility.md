@@ -14,6 +14,7 @@
 | Streambels           | | Works fine as a controller. |
 | UPnP Monkey          | [~~Play Store~~](https://play.google.com/store/apps/details?id=at.bcoder.upnpmonkey) | Supports multiple renders simultaneously. |
 | RadioUpnp            | [Play Store](https://play.google.com/store/apps/details?id=com.watea.radio_upnp) | Works fine. Streaming internet radio. |
+| Symfonium            | [Official page](https://symfonium.app/) | Streams music perfectly |
 
 # iOS
 | Name | Links | Notes |
