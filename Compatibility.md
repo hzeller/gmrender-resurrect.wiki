@@ -49,6 +49,7 @@
 | MusPnp | [Github](https://github.com/phpbg/muspnp/) | |
 | Volumio 3 | [Website](https://volumio.com/en/) | Works well with miniDLNA plugin on Debian Buster.<br> See also: https://github.com/quatmo/gmrender-volumio/ |
 | MoodeAudio | [Website](https://moodeaudio.org/) | Tested with v7.6 on Debian Buster. |
+| Upplay | [Website](https://www.lesbonscomptes.com/upplay/index.html) | Works pretty well aside from some buffering issues. Tested with Control Point and Renderer on the same machine, Arch Linux, Upplay version 1.9.4. |
 
 # Misc
 | Platform | Name | Links | Notes |
