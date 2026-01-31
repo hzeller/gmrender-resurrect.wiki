@@ -15,7 +15,7 @@
 | UPnP Monkey          | [~~Play Store~~](https://play.google.com/store/apps/details?id=at.bcoder.upnpmonkey) | Supports multiple renders simultaneously. |
 | RadioUpnp            | [Play Store](https://play.google.com/store/apps/details?id=com.watea.radio_upnp) | Works fine. Streaming internet radio. |
 | Symfonium            | [Official page](https://symfonium.app/) | Streams music perfectly |
-| WiiM Home App        | [Official page](https://wiimhome.com/app) | Streams music perfectly as DLNA Out MP3 128kbps/320kbps or FLAC 24-bit/48kHz |
+| WiiM Home App        | [Official page](https://wiimhome.com/app) | DLNA Out: MP3 128kbps/320kbps or FLAC 24-bit/48kHz |
 
 # iOS
 | Name | Links | Notes |
